@@ -65,19 +65,19 @@ export function SiteHeader() {
         <a
           href="#top"
           onClick={(e) => handleAnchorClick(e, "#top")}
-          className="group inline-flex items-center gap-3 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-electric"
+          className="group inline-flex shrink-0 items-center gap-3 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-electric"
           aria-label="Mohamed Shafee M Home"
         >
-          <span className="h-2 w-2 bg-electric transition-transform duration-300 group-hover:scale-125" />
-          <span className="font-display text-base font-bold tracking-[0.22em] text-foreground uppercase">
+          <span className="h-2 w-2 shrink-0 bg-electric transition-transform duration-300 group-hover:scale-125" />
+          <span className="font-display text-base font-bold tracking-[0.22em] whitespace-nowrap text-foreground uppercase">
             Mohamed Shafee M
           </span>
-          <span className="hidden border-l border-hairline pl-3 font-mono text-[10px] tracking-[0.18em] text-lavender/75 uppercase sm:inline">
+          <span className="hidden border-l border-hairline pl-3 font-mono text-[10px] tracking-[0.18em] whitespace-nowrap text-lavender/75 uppercase sm:inline md:hidden xl:inline">
             Full-Stack · AI
           </span>
         </a>
 
-        <nav aria-label="Primary navigation" className="hidden items-center gap-8 md:flex">
+        <nav aria-label="Primary navigation" className="hidden items-center gap-5 lg:gap-8 md:flex">
           {NAV_ITEMS.map((item) => (
             <motion.a
               key={item.href}
@@ -85,7 +85,7 @@ export function SiteHeader() {
               onClick={(e) => handleAnchorClick(e, item.href)}
               whileHover={{ y: -1 }}
               transition={AERIS_HOVER_TRANSITION}
-              className="group relative inline-flex items-baseline gap-2 py-1.5 text-xs tracking-[0.15em] text-muted uppercase transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-electric"
+              className="group relative inline-flex items-baseline gap-2 py-1.5 text-xs tracking-[0.15em] whitespace-nowrap text-muted uppercase transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-electric"
             >
               <span className="font-mono text-[10px] text-electric transition-colors group-hover:text-lavender">
                 {item.index}
@@ -106,7 +106,7 @@ export function SiteHeader() {
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
             transition={AERIS_HOVER_TRANSITION}
-            className="hidden items-center gap-2 border border-electric bg-electric/12 px-4 py-2 font-mono text-[11px] uppercase tracking-[0.16em] text-foreground transition-colors hover:bg-electric hover:text-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-lavender md:inline-flex"
+            className="hidden shrink-0 items-center gap-2 border border-electric bg-electric/12 px-4 py-2 font-mono text-[11px] uppercase tracking-[0.16em] whitespace-nowrap text-foreground transition-colors hover:bg-electric hover:text-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-lavender md:inline-flex"
           >
             <span>Start Project</span>
             <ArrowUpRight className="h-3.5 w-3.5 text-lavender" aria-hidden="true" />
