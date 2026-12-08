@@ -1,0 +1,27 @@
+:root {
+  --aeris-bg: #090d1a;
+  --aeris-surface: #111b35;
+  --aeris-surface-elevated: #162242;
+  --aeris-fg: #f5f4f0;
+  --aeris-muted: #a6b0d1;
+  --aeris-subtle: #6e799e;
+  --aeris-electric: #526bff;
+  --aeris-violet: #9475ff;
+  --aeris-lavender: #c7b8ff;
+  --aeris-hairline: rgba(199, 184, 255, 0.16);
+  --aeris-hairline-strong: rgba(199, 184, 255, 0.34);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
